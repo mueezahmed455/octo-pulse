@@ -1,5 +1,7 @@
 # octo-pulse
 
+[![CI](https://github.com/mueezahmed455/octo-pulse/actions/workflows/ci.yml/badge.svg)](https://github.com/mueezahmed455/octo-pulse/actions/workflows/ci.yml)
+
 Synchronous, event-driven paper-trading core in pure Python 3 stdlib (3.10+).
 
 Proves exact bit-for-bit backtest-to-paper parity on a single deterministic `EventBus`:
